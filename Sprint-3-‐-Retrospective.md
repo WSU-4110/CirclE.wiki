@@ -17,6 +17,8 @@ Ankith - added final touches to newsletter.js
 
 Ahmad Khan - Features work according to specfications
 
+Nini Ola - using feedback to make app better/ paying more attention to feature requirements 
+
 
 
 
@@ -30,6 +32,8 @@ Ahmad Q- Some of the features and UI lacked structure.
 
 Ahmad Khan - Collaboration was affected due to busy schedules
 
+Nini Ola - some features showed lack of improvements throughout sprint 
+
 
 
 
@@ -42,6 +46,9 @@ Ankith - Learn how to split tasks between coworkers
 Ahmad Q- This is the final sprint. But overall a learning experience
 
 Ahmad Khan - Final Sprint - Learn how to collaborate more affectively
+
+Nini Ola - better time management and communication 
+
 
 
 
@@ -85,6 +92,8 @@ Ankith - none
 
 Ahmad Q0 None
 
+Nini: none
+
 ## Decisions Made
 
 Shayan - All decision were solved
@@ -95,6 +104,7 @@ Ahmad Q- Collaborations decisions were solved
 
 Ahmad Khan - All decision were resolved
 
+Nini Ola - all decisions solved 
 
 
 End Time: 5 pm
