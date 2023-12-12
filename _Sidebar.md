@@ -23,6 +23,13 @@
 * [Scrum Meeting #9 on Oct 24 :](https://github.com/WSU-4110/CirclE/wiki/Meeting-9)
 * [Scrum Meeting #10 on Oct 26 :](https://github.com/WSU-4110/CirclE/wiki/Meeting-10)
 * [Scrum Meeting #11 on Nov 2 :](https://github.com/WSU-4110/CirclE/wiki/Meeting-11)
+* [Scrum Meeting #12 on Nov 2 :](https://github.com/WSU-4110/CirclE/wiki/Meeting-12)
+* [Scrum Meeting #13 on Nov 2 :](https://github.com/WSU-4110/CirclE/wiki/Meeting-13)
+* [Scrum Meeting #14 on Nov 2 :](https://github.com/WSU-4110/CirclE/wiki/Meeting-14)
+* [Scrum Meeting #15 on Nov 2 :](https://github.com/WSU-4110/CirclE/wiki/Meeting-15)
+* [Scrum Meeting #16 on Nov 2 :](https://github.com/WSU-4110/CirclE/wiki/Meeting-16)
+* [Scrum Meeting #17 on Nov 2 :](https://github.com/WSU-4110/CirclE/wiki/Meeting-17)
+
 
 
 
