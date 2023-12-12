@@ -22,6 +22,9 @@ Ankith - Prepare for presentation
 
 Ahmad Q- Final debugging, ensuring the UI is good and working and removed unused code
 
+Ahmad khan - Improved code and worked on  presentation
+
+
 Jia- Still wrap up what we had with Ankith
 
 
@@ -36,4 +39,4 @@ Ahmad Q- No
 
 Jia - No
 
-
+Ahmad Khan - n0
