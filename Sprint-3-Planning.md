@@ -62,10 +62,15 @@ finalized all sections worked on: home page, categories page, displaying reuse, 
 ## Ahmad Qureshi-
 
 Added Eco-Ratings for products
+
 Added leadership board for rating users
+
 Added user autheticarion for UserItems
+
 Added user authentication for Ratings
+
 Fixed Categories to show the right screen 
+
 Added Categories if items to database
 
 
