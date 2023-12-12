@@ -26,3 +26,16 @@ Ahmad Qureshi | Backend-frontend connection | Backend-Frontendconnection- -scree
 </div></b><!--EndFragment-->
 </body>
 </html>
+
+
+-- | -- | -- | -- | --
+
+Ahmad Khan | Backend-frontend connection | Backend-Frontendconnection- -screen desining | Profile design | =Presentation ready and merge code
+
+</div></b><!--EndFragment-->
+</body>
+</html>
+
+</div></b><!--EndFragment-->
+</body>
+</html>
