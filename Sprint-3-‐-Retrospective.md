@@ -71,7 +71,10 @@ Added more items to Categories
 
 Ahmad Khan Assigned 11/15 - 12/5
 Worked on  Newsletter.js
-Worked on improve individual features
+Integrated a News API in the newsletter page.
+Added a news filter to display news only related to sustainability.
+Added dynamic rendering and “load more” functionality to the newsletter page.
+Updated newsletter tiles to open full news article when pressed.
 
 
 ## Open Issues
