@@ -9,30 +9,45 @@ Participants:   Shayan, Ahmad Q, Ahmad K, Jia, Nini. Ankith
 ## What Went Well
 
 Shayan - We communicated and complete most of our frontend
+
 Ahmad Qureshi- Frontend design visualized and started work on
+
 Jia- Large amout of research
 
+Ankith - Division of research and starting app's base
 
 
 ## What Didn't Go Well
 
 Shayan - Everything went well in my opinion
+
 Ahmad Qureshi- Everything went smoothly
+
 Jia - Everything went well in my opinion
+
+Ankith - I felt that everything went smoothly
 
 
 
 ## Improvements for Next Sprint
 
 Shayan - Add more features
+
 Ahmad Qureshi - Work on UI 
+
 Jia- Create more catergory
+
+Ankith - Make changes visually appealing
 
 
 ## - Action Items: [Assigned to, Deadline]
 
-Shayan - Frontend for homepage Assigned Sept 27, Deadline Oct 144
+Shayan - Frontend for homepage Assigned Sept 27, Deadline Oct 14
+
 Ahmad Qureshi - Backend-Frontend connection
+
+Ankith - Frontend for Welcome/Loading screen, Assigned Sept 27, Deadline Oct 14
+
 
 
 
@@ -43,7 +58,8 @@ Chat room
 
 ## Decisions Made
 Fix current bugs
-	
+
+Screens made
 
 
 End Time: 
