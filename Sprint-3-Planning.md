@@ -34,6 +34,22 @@ Added the necessary projects needed so that the page has content.
 
 Created tabs for newsletter and drop down menu alongside with Ahmed K and Jia
 
+## Nini OLa 
+created organization homepage and linked it to database 
+worked on making organization Create newsletter, sell items and events 
+organization are able to view the items they have added 
+worked on home page features 
+rearranged the app
+made ui more user friendly
+worked on categories page and made it display the correct screens
+displaying reuse, reduce and recycle content 
+reworking and build all databases 
+
+finalized all sections worked on: home page, categories page, displaying reuse, reduce and recycle content and connection to database. organization homepages and connection to database (both of them). rearrangine the ui to make items more user friendly 
+
+
+
+ 
 ## Ahmad Qureshi-
 
 Added Eco-Ratings for products
