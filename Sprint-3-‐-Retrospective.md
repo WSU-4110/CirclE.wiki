@@ -10,7 +10,9 @@ Participants:   Shayan, Ahmad Q, Ahmad K, Jia, Nini. Ankith
 ## What Went Well
 
 Shayan - added feature and made code clean
+
 Ahmad Q- Team worked on their assigned features
+
 Ankith - added final touches to newsletter.js
 
 
@@ -18,7 +20,9 @@ Ankith - added final touches to newsletter.js
 ## What Didn't Go Well
 
 Shayan - communication since everybody got busy with exams
+
 Ankith - Me and Jia couldn’t complete drop down menu/categories so handed over to Nini
+
 Ahmad Q- Some of the features and UI lacked structure.
 
 
@@ -26,7 +30,9 @@ Ahmad Q- Some of the features and UI lacked structure.
 ## Improvements for Next Sprint
 
 Shayan - Final sprint but overall learn the importance of communication and understanding
+
 Ankith - Learn how to split tasks between coworkers
+
 Ahmad Q- This is the final sprint. But overall a learning experience
 
 
@@ -58,13 +64,17 @@ Added more items to Categories
 ## Open Issues
 
 Shayan - none
+
 Ankith - none
+
 Ahmad Q0 None
 
 ## Decisions Made
 
 Shayan - All decision were solved
+
 Ankith - Collaborated with others and handed off problematic code to Nini for her to resolve. All solved
+
 Ahmad Q- Collaborations decisions were solved
 
 
