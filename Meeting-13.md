@@ -13,6 +13,8 @@ Ahmad Qureshi - Choose features like Eco-Ratings
 
 Jia - Chose feature drop down menu to collaborate on with others and worked on 
 
+Ahmad Khan -  Choose to work on the news letter page
+
 # What will you do today : 
 
 Shayan - Add verification for email feature
@@ -22,6 +24,9 @@ Ankith - Created space for newsletter.
 Ahmad Q - Started implementation of new features and upgrade older ones
 
 Jia - redesign  category and implement all the features.
+
+Ahmad Khan - Started on the features.
+
 
 # Are there any impediments or blockers : 
 
@@ -33,3 +38,4 @@ Ahmad Q - No
 
 Jia -  No
 
+Ahmad Khan - no
