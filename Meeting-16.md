@@ -11,6 +11,9 @@ Ahmad Q- Went back and added user authentication for the pages I was assigned to
 
 Jia - Working with Ankith for the item page and drop down menu
 
+Ahmad Khan - Added my features on Ankiths base code.
+
+
 # What will you do today : 
 
 Shayan - Research on how to implement isProfitable in code
@@ -20,6 +23,9 @@ Ankith - Debug any errors for the page
 Ahmad Q - Made sure my pages work and fixed app where it didn’t work
 
 Jia -Working on new pages
+
+Ahmad K - Debug any errors
+
 
 # Are there any impediments or blockers :
 
@@ -31,3 +37,4 @@ Ahmad Q- No
 
 Jia -No
 
+Ahmad Khan - No
