@@ -23,10 +23,15 @@ Valuable item icon: nini
 ## Ankith - 
 
 added newsletter.js
+
 Created base for newsletter.js
+
 Created drop down menu function
+
 Added DiyProjects.js code and page
+
 Added the necessary projects needed so that the page has content.
+
 Created tabs for newsletter and drop down menu alongside with Ahmed K and Jia
 
 ## Ahmad Qureshi-
