@@ -59,10 +59,11 @@ Added Categories if items to database
   Redo the headline and item research name,redesign the whole page make sure all item are shown.
 
 
-
-
-
-
+## Ahmad Khan-
+Integrated a News API in the newsletter page.
+Added a news filter to display news only related to sustainability.
+Added dynamic rendering and “load more” functionality to the newsletter page.
+Updated newsletter tiles to open full news article when pressed. 
 
 
 
