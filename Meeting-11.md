@@ -2,6 +2,7 @@ Team Member : Shayan Bhatti
 Ankith Goutham
 Ahmad Qureshi
 Jia Zhan
+Ahmad Khan
 
 # What did you do yesterday?’ 
 
@@ -11,6 +12,9 @@ Ankith - Cleaned up UI and made it look nice.
 
 Ahmad Q - UI upgrades to new screen - ADD items and Saved Items
 
+Ahmad Khan - Ui upgrades on the profile page
+
+
 Jia - Finished 3 pages
 
 # What will you do today? 
@@ -19,6 +23,7 @@ Shayan - Prepare for presentation.
  
 Ankith - Rehearse and get ready for our next presentation.
 
+Ahmad Khan - Connecting my features to firebase
 
 Ahmad Q - Make sure the App is presentation ready and works 
 
@@ -33,4 +38,6 @@ Ankith - No
 Ahmad Q - No
 
 Jia - No
+
+Ahmad Khan - no
 
