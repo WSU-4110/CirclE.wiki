@@ -21,3 +21,5 @@
 * Backing up app -Ahmad Qureahi
 * Connecting organization page to database -Jia
 * User defined items page -Ahmad Qureshi
+* Login Authentication for Items Page - Ahmad Qureshi
+* Firebase setup to support User items - Ahmad Qureshi
