@@ -1,5 +1,9 @@
 # Sprint 1:Building the database / search engine for big list and sublists 
 ## oct1st - 31st 
+
+
+
+
 ## Goals: 
 * finish database
 * List of items and all appropriate categories 
