@@ -11,7 +11,7 @@
 * [Sprint 2](https://github.com/WSU-4110/CirclE/wiki/Sprint-2-%E2%80%90-Retrospective)
 * [Sprint 3](https://github.com/WSU-4110/CirclE/wiki/Sprint-3-%E2%80%90-Retrospective)
 
-* #Scrum Meetings
+* # Scrum Meetings
 * [Scrum Meeting #1:](https://github.com/WSU-4110/CirclE/wiki/Meeting-1))
 * [Scrum Meeting #2:](https://github.com/WSU-4110/CirclE/wiki/Meeting-2))
 * [Scrum Meeting #3:](https://github.com/WSU-4110/CirclE/wiki/Meeting-3))
