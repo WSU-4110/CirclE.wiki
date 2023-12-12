@@ -1,4 +1,4 @@
-# Sprint 1:Building the database / search engine for big list and sublists: written by Nini
+# Nini: Sprint 1:Building the database / search engine for big list and sublists
 ## oct1st - 31st 
 
 
