@@ -10,11 +10,11 @@ Welcome to the CirclE wiki!
 * Ankith Goutham
 * Nini Ola
 * Ahmad Khan
-* Jia zhan
+* Jia Khan
 
 
 
-## Technology Stack Used For Developnet
+## Technology Stack Used For Development
 
 * [Firebase](https://firebase.google.com/)
 * [React Native](https://reactnative.dev/)
