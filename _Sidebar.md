@@ -18,6 +18,11 @@
 * [Scrum Meeting #4 on 9/21/2023 :](https://github.com/WSU-4110/CirclE/wiki/Meeting-4)
 * [Scrum Meeting #5 on 9/25/2023 :](https://github.com/WSU-4110/CirclE/wiki/Meeting-5)
 * [Scrum Meeting #6 on 10/04/2023 :](https://github.com/WSU-4110/CirclE/wiki/Meeting-6)
+* [Scrum Meeting #7 on Oct 16  :](https://github.com/WSU-4110/CirclE/wiki/Meeting-7)
+* [Scrum Meeting #8 on Oct 19 :](https://github.com/WSU-4110/CirclE/wiki/Meeting-8)
+* [Scrum Meeting #9 on Oct 24 :](https://github.com/WSU-4110/CirclE/wiki/Meeting-9)
+* [Scrum Meeting #10 on Oct 26 :](https://github.com/WSU-4110/CirclE/wiki/Meeting-10)
+* [Scrum Meeting #11 on Nov 2 :](https://github.com/WSU-4110/CirclE/wiki/Meeting-11)
 
 
 
