@@ -7,7 +7,6 @@
 * Connecting profile to database  Ahmad Khan
 * Search bar - nini
 * Connecting homepage to database -nini 
-* Save button connecting to database Ahmad Qureshi
 * Categories page connection to database -Jia
 * Organization sign in: connection to database -Jia
 * Created an toggle switch that will depend on if its on or off and it will direct them to the respected page -  shayan
@@ -22,4 +21,5 @@
 * Connecting organization page to database -Jia
 * User defined items page -Ahmad Qureshi
 * Login Authentication for Items Page - Ahmad Qureshi
+* Save button connecting to database Ahmad Qureshi
 * Firebase setup to support User items - Ahmad Qureshi
