@@ -21,7 +21,8 @@ Ankith - Rehearse and get ready for our next presentation.
 
 
 Ahmad Q - Make sure the App is presentation ready and works 
-Jia - Pratice presentation
+
+Jia - Practice  presentation
 
 # Are there any impediments or blockers? 
 
