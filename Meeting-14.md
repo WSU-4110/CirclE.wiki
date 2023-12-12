@@ -9,6 +9,9 @@ Ankith - Made alterations to base code of newsletter.js
 
 Ahmad Qureshi- Planned on working on UI upgrades
 
+Ahmad Khan - Collaborated with ankith on newsletter page 
+
+
 Jia - Separate headline and items that i had for my page so headline will stick to top as individual block when scrolled down 
 
 
@@ -22,6 +25,9 @@ Ahmad Qureshi- Worked on UI updgrades
 
 Jia- worked on another  cate pages
 
+Ahmad Khan - Work on UI 
+
+
 
 # Are there any impediments or blockers : 
 
@@ -30,5 +36,7 @@ Shayan - no
 Ankith - no
 
 Ahmad Q - No
+
+Ahmad Khan - no
 
 Jia - NO
