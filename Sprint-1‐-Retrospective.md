@@ -16,6 +16,7 @@ Jia- Large amout of research
 
 Ankith - Division of research and starting app's base
 
+Ahmad Khan - Completed research
 
 ## What Didn't Go Well
 
@@ -26,6 +27,8 @@ Ahmad Qureshi- Everything went smoothly
 Jia - Everything went well in my opinion
 
 Ankith - I felt that everything went smoothly
+
+Ahmad Khan - Everything went well
 
 
 
@@ -39,6 +42,8 @@ Jia- Create more catergory
 
 Ankith - Make changes visually appealing
 
+Ahmad - Improve UI
+
 
 ## - Action Items: [Assigned to, Deadline]
 
@@ -48,7 +53,7 @@ Ahmad Qureshi - Backend-Frontend connection
 
 Ankith - Frontend for Welcome/Loading screen, Assigned Sept 27, Deadline Oct 14
 
-
+Ahmad Khan - Backend-Frontend connection
 
 
 ## Open Issues
