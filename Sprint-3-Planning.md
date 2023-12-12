@@ -11,10 +11,13 @@ Valuable item icon: nini
 
 ## Shayan - 
 
-added verification to create account so it sent a verification to your email after signing up
-Added reset password in login screen 
-Added profit indicator to all the category item and set it as boolean 
-Added profit indicator in real time database.
+1) added verification to create account so it sent a verification to your email after signing up.
+
+2) Added reset password in login screen.
+
+3) Added profit indicator to all the category item and set it as boolean.
+ 
+4) Added profit indicator in real time database.
 
 
 ## Ankith - 
