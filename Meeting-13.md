@@ -11,6 +11,8 @@ Ankith - Chose feature drop down menu to collaborate on with others and worked o
 
 Ahmad Qureshi - Choose features like Eco-Ratings
 
+Jia - Chose feature drop down menu to collaborate on with others and worked on 
+
 # What will you do today : 
 
 Shayan - Add verification for email feature
@@ -19,6 +21,8 @@ Ankith - Created space for newsletter.
 
 Ahmad Q - Started implementation of new features and upgrade older ones
 
+Jia - redesign  category and implement all the features.
+
 # Are there any impediments or blockers : 
 
 Shayan - No
@@ -26,4 +30,6 @@ Shayan - No
 Ankith - No
 
 Ahmad Q - No
+
+Jia -  No
 
