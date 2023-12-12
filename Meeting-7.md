@@ -1,11 +1,13 @@
-Team Member : Shayan Bhatti
+Team Member : 
+Nini Ola
+Shayan Bhatti
 Ankith Goutham
 Ahmad Qureshi
 Jia Zhan
 Ahmad Khan
 
 # What did you do yesterday?  
-
+Nini Ola : planned and research for technolog stack and completion of tasks
 Shayan - Research about what database you could use for sign in and sign up. 
 
 Ankith - Do research on all my assigned sections
@@ -24,6 +26,8 @@ Shayan - Implement firebase to sign up.
  Ankith - Create base code for my sections.
 
 Ahmad Q- Implement Some new screen with added features
+
+Nini - implement firestore for database/ implement backend frontend connnections for my part 
 
 Jia - Refine my category pages
 
