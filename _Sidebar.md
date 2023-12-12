@@ -28,6 +28,8 @@
 * [Scrum Meeting #14 on Nov 20 :](https://github.com/WSU-4110/CirclE/wiki/Meeting-14)
 * [Scrum Meeting #15 on Nov 23 :](https://github.com/WSU-4110/CirclE/wiki/Meeting-15)
 * [Scrum Meeting #16 on Dec 1 :](https://github.com/WSU-4110/CirclE/wiki/Meeting-16)
+* [Scrum Meeting #17 on Dec 4 :](https://github.com/WSU-4110/CirclE/wiki/Meeting-17)
+
 
 
 
