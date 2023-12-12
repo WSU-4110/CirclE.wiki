@@ -5,10 +5,10 @@ Welcome to the CirclE wiki!
 ## CirclE Members- 
 
 
+* Nini Ola
 * Ahmad Qureshi
 * Shayan Bhatti
 * Ankith Goutham
-* Nini Ola
 * Ahmad Khan
 * Jia Khan
 
