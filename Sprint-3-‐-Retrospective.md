@@ -84,6 +84,29 @@ Added dynamic rendering and “load more” functionality to the newsletter page
 Updated newsletter tiles to open full news article when pressed.
 
 
+Nini Ola Assigned 11/15 -12/5
+created organization homepage and linked it to database 
+
+worked on making organization Create newsletter, sell items and events 
+
+organization are able to view the items they have added 
+
+worked on home page features 
+
+rearranged the app
+
+made ui more user friendly
+
+worked on categories page and made it display the correct screens
+
+displaying reuse, reduce and recycle content 
+
+reworking and build all databases 
+
+finalized all sections worked on: home page, categories page, displaying reuse, reduce and recycle content and connection to database. organization homepages and connection to database (both of them). rearrangine the ui to make items more user friendly 
+
+
+
 ## Open Issues
 
 Shayan - none
