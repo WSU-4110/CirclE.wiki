@@ -1,6 +1,6 @@
-# Sprint Plan 2
+# Sprint Plan 2: Nini
 
-
+copy and pasted from google docs
 
 * Connecting sigin to database - shayan
 * Connecting create an account to database - shayan
