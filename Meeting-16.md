@@ -9,6 +9,8 @@ Ankith - Handed over code to Ahmed Khan for newsletter so he could update
 
 Ahmad Q- Went back and added user authentication for the pages I was assigned to
 
+Jia - Working with Ankith for the item page and drop down menu
+
 # What will you do today : 
 
 Shayan - Research on how to implement isProfitable in code
@@ -17,6 +19,8 @@ Ankith - Debug any errors for the page
 
 Ahmad Q - Made sure my pages work and fixed app where it didn’t work
 
+Jia -Working on new pages
+
 # Are there any impediments or blockers :
 
 Shayan - No
@@ -24,4 +28,6 @@ Shayan - No
 Ankith - No
 
 Ahmad Q- No
+
+Jia -No
 
