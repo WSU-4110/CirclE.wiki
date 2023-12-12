@@ -13,6 +13,9 @@ Ahmad Qureshi- Implemented Leftover features like eco-rating and worked on categ
 
 Jia - Changed categories page to items page
 
+Ahmad Khan -  Worked on integrating the  news Api and new filter
+
+
 # What will you do today : 
 
 Shayan - Add isProfitable to realtime database
@@ -23,6 +26,9 @@ Ahmad Qureshi- Made the current database structure better to work with app
 
 Jia- Redesign all the features for items page
 
+Ahmad Khan -  Refining the previously added feature on newsletter page
+
+
 # Are there any impediments or blockers : 
 
 Shayan - no
@@ -32,3 +38,5 @@ Ankith - no
 Ahmad Q- No
 
 Jia - No
+
+Ahmad Khan - no
