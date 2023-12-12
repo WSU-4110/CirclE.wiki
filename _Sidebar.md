@@ -5,6 +5,6 @@
 * [Sprint 2](https://github.com/WSU-4110/CirclE/wiki/Sprint-2-Planning)
 * [Sprint 3](https://github.com/WSU-4110/CirclE/wiki/Sprint-3-Planning)
 * # Sprint Retrospectives
-* [Sprint 1](https://github.com/WSU-4110/CirclE/wiki/Sprint-1-%E2%80%90-Retrospective)
+* [Sprint 1](https://github.com/WSU-4110/CirclE/wiki/Sprint-1%E2%80%90-Retrospective)
 * [Sprint 2](https://github.com/WSU-4110/CirclE/wiki/Sprint-2-%E2%80%90-Retrospective)
 * [Sprint 3](https://github.com/WSU-4110/CirclE/wiki/Sprint-3-%E2%80%90-Retrospective)
