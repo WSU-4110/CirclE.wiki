@@ -46,10 +46,17 @@ Added Categories if items to database
 
 ## Jia Zhan-
 
-1. Changes my part to items, redo the new pages and re design all the pictures, re import the new pics, expanded category to 10 items per page.
-2. Create new tab, create new category icon and connect to new pages, create and design drop down menu for each item, add reduce,reuse,recycle and cancel button so it can back to origin page with Ankith
- 3.Refine the button feature, makes sure it pops up why iOS gives the alert, show reason on warning system.
-4. Recoding my pages so it can fit more items than 4, redo the headline and item research name,redesign the whole page make sure all item are shown.
+  Changes my part to items
+  Redo the new pages and re design all the pictures re import the new pics
+  Expanded category to 10 items per page.
+  Create new tab for new page
+  create new category icon and connect to new pages
+  create and design drop down menu for each item
+ Add reduce,reuse,recycle and cancel button so it can back to origin page with Ankith
+  Refine the button feature, makes sure it pops up why iOS gives the alert
+ Design and show notification on IOS warning system
+  Recoding my pages so it can fit more items than 4
+  Redo the headline and item research name,redesign the whole page make sure all item are shown.
 
 
 
