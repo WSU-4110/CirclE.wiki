@@ -2,6 +2,7 @@ Team Member : Shayan Bhatti
 Ankith Goutham
 Ahmad Qureshi
 Jia Zhan
+Ahmad Khan
 
 # What did you do yesterday?
 
