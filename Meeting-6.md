@@ -30,7 +30,7 @@ Ahmad Qureshi | Backend-frontend connection | Backend-Frontendconnection- -scree
 
 -- | -- | -- | -- | --
 
-Ahmad Khan | Backend-frontend connection | Backend-Frontendconnection- -screen desining | Profile design | =Presentation ready and merge code
+Ahmad Khan | Backend-frontend connection | Profile screen design and research | =Presentation slides ready
 
 </div></b><!--EndFragment-->
 </body>
