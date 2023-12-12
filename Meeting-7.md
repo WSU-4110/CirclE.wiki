@@ -13,6 +13,9 @@ Ahmad Qureshi -Planned on what I am going to do for the sprint
 
 Jia Zhan - Research what i did for my part
 
+Ahmad Khan - Research my assigned section
+
+
 # What will you do today? 
 
 Shayan - Implement firebase to sign up.
@@ -23,6 +26,9 @@ Ahmad Q- Implement Some new screen with added features
 
 Jia - Refine my category pages
 
+Ahmad Khan - Start working on my settings page
+
+
 # Are there any impediments or blockers? 
 
 Shayan - Not to my screens. 
@@ -32,3 +38,6 @@ Ankith - Need to learn how to utilize location services.
 Ahmad Q- No
 
 Jia  - No
+
+Ahmad Khan - No
+
