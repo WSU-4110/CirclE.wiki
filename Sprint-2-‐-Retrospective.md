@@ -11,6 +11,8 @@ Participants:   Shayan, Ahmad Q, Ahmad K, Jia, Nini. Ankith
 Shayan : decided what features need to be added and divided it fairly among team member
 Ankith: Able to get my work assigned and positive feedback
 Ahmad Qureshi- Communication, collaborations. Got good work done
+Ahmad Khan - All assigned features work as intended
+
 
 
 
@@ -19,12 +21,16 @@ Ahmad Qureshi- Communication, collaborations. Got good work done
 Shayan : Didn't prepare for the deadline, and were not able to add features that we wanted because of the deadline.
 Ankith: Conflicts arrived for finding a meeting time for next meeting.
 Ahmad Qureshi- Fell short on bringing some feature. Conflict with meeting times
+Ahmad Khan: There were some time conflits for meetings 
+
 
 ## Improvements for Next Sprint
 
 Shayan : Be more cautious of deadlines.
 Ankith: Be sure to free up space for team meetings in my week,.
 Ahmad Qureshi- Make sure features are done and UI looks good
+Ahmad Khan-  making sure to merge earlier to test features well before presentation
+
 
 
 ## - Action Items: [Assigned to, Deadline]
@@ -37,6 +43,10 @@ Components part/recycle/reduce/reuse drop down, Assigned to Ankith, Deadline 11/
 Added new page  - ADD items- to the app. Feature where users can add items to recycle - ASSIGNED TO- Ahmad Q  Deadline 11/2
 Added new page  - Saved items- to the app. Feature where users can like and save items - ASSIGNED TO- Ahmad Q  Deadline 11/2
 Back up app and ensure its all working - ASSIGNED TO- Ahmad Q  Deadline 11/2
+Chat Room- ASSIGNED TO- Ahmad Khan  Deadline 11/2
+Setting page: includes profile- ASSIGNED TO- Ahmad Khan  Deadline 11/2
+Connecting profile to database- ASSIGNED TO- Ahmad Khan  Deadline 11/2
+
 
 
 ## Open Issues
