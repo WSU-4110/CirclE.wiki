@@ -15,6 +15,9 @@ Ahmad Q- Team worked on their assigned features
 
 Ankith - added final touches to newsletter.js
 
+Ahmad Khan - Features work according to specfications
+
+
 
 
 ## What Didn't Go Well
@@ -25,6 +28,9 @@ Ankith - Me and Jia couldn’t complete drop down menu/categories so handed over
 
 Ahmad Q- Some of the features and UI lacked structure.
 
+Ahmad Khan - Collaboration was affected due to busy schedules
+
+
 
 
 ## Improvements for Next Sprint
@@ -34,6 +40,9 @@ Shayan - Final sprint but overall learn the importance of communication and unde
 Ankith - Learn how to split tasks between coworkers
 
 Ahmad Q- This is the final sprint. But overall a learning experience
+
+Ahmad Khan - Final Sprint - Learn how to collaborate more affectively
+
 
 
 
@@ -60,6 +69,10 @@ Added User authentication for Add Items
 Fixed Database and Code to make the categories screen work
 Added more items to Categories
 
+Ahmad Khan Assigned 11/15 - 12/5
+Worked on  Newsletter.js
+Worked on improve individual features
+
 
 ## Open Issues
 
@@ -76,6 +89,8 @@ Shayan - All decision were solved
 Ankith - Collaborated with others and handed off problematic code to Nini for her to resolve. All solved
 
 Ahmad Q- Collaborations decisions were solved
+
+Ahmad Khan - All decision were resolved
 
 
 
