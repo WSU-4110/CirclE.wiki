@@ -7,6 +7,8 @@ Shayan - Finish up researching on how to implement isProfitable
 
 Ankith - Finished up pages that I worked on, finished structure for drop down menu.
 
+Jia - Finished most of the feature, refine the code makes it do not looks duplicate it.
+
 Ahmad Q- Worked on improving the app
 
 # What will you do today : 
@@ -17,6 +19,8 @@ Ankith - Prepare for presentation
 
 Ahmad Q- Final debugging, ensuring the UI is good and working and removed unused code
 
+Jia- Still wrap up what we had with Ankith
+
 
 # Are there any impediments or blockers : 
 
@@ -25,5 +29,7 @@ Shayan - No
 Ankith - No
 
 Ahmad Q- No
+
+Jia - No
 
 
