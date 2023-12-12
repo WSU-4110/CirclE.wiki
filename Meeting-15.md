@@ -11,6 +11,8 @@ Ankith - Pivoted towards working on drop down menu brainstorm.
 
 Ahmad Qureshi- Implemented Leftover features like eco-rating and worked on categories
 
+Jia - Changed categories page to items page
+
 # What will you do today : 
 
 Shayan - Add isProfitable to realtime database
@@ -19,6 +21,8 @@ Ankith - Create meeting time with Jia
 
 Ahmad Qureshi- Made the current database structure better to work with app
 
+Jia- Redesign all the features for items page
+
 # Are there any impediments or blockers : 
 
 Shayan - no
@@ -26,3 +30,5 @@ Shayan - no
 Ankith - no
 
 Ahmad Q- No
+
+Jia - No
