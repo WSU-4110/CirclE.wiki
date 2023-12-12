@@ -1,4 +1,4 @@
-# Nini: Sprint 1: Research/Planning and Starting Database/Frontend Section
+#Sprint 1: Research/Planning and Starting Database/Frontend Section
 
 ## Goals
 * create database
