@@ -35,8 +35,8 @@ Added user authentication for Ratings
 Fixed Categories to show the right screen 
 Added Categories if items to database
 
-##Jia-
 
+## Jia Zhan-
 
 
 
