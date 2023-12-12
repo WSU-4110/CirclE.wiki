@@ -11,6 +11,9 @@ Ahmad Qureshi- Pick from features that weren’t implemented yet
 
 Jia Zhan - Chose features to work on
 
+Ahmad Khan - Looked at features to be implemented
+
+
 # What will you do today : 
 
 Shayan - research about the feature that need to be added.
@@ -20,6 +23,9 @@ Ankith - Work on seeing necessary info on features
 Ahmad Qureshi- Work on implementing the new features
 
 Jia Zhan - work on the features that i've chosen
+
+Ahmad Khan -  Researching the necessary features
+
 
 # Are there any impediments or blockers :
 
@@ -31,3 +37,4 @@ Ahmad Qureshi - No
 
 Jia zhan -No
 
+Ahmad Khan - no
