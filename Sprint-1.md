@@ -5,9 +5,8 @@
 * List of items and all appropriate categories 
 * create Pages that require databases and what databases they require 
 * Different database tables being created 
-* Items 
-* Users 
-* Organization 
+* Users page
+* Organization page
 * Start frontend sections 
 * Finish login 
 * Create account 
