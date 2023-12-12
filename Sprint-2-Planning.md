@@ -1,4 +1,4 @@
-# Sprint Plan 2: Nini
+# Sprint Plan 2: 
 
 copy and pasted from google docs
 
