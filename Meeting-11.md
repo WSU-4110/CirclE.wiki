@@ -14,6 +14,7 @@ Ahmad Q - UI upgrades to new screen - ADD items and Saved Items
 
 Ahmad Khan - Ui upgrades on the profile page
 
+nini - finished all features for homescreen
 
 Jia - Finished 3 pages
 
@@ -29,6 +30,8 @@ Ahmad Q - Make sure the App is presentation ready and works
 
 Jia - Practice  presentation
 
+Nini- presentation prep
+
 # Are there any impediments or blockers? 
 
 Shayan - No. 
@@ -41,3 +44,4 @@ Jia - No
 
 Ahmad Khan - no
 
+nini - no
