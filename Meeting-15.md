@@ -15,6 +15,8 @@ Jia - Changed categories page to items page
 
 Ahmad Khan -  Worked on integrating the  news Api and new filter
 
+Nini - working on categories and connecting to database
+
 
 # What will you do today : 
 
@@ -28,6 +30,8 @@ Jia- Redesign all the features for items page
 
 Ahmad Khan -  Refining the previously added feature on newsletter page
 
+nini ola - adding more features to items in database 
+
 
 # Are there any impediments or blockers : 
 
@@ -36,6 +40,8 @@ Shayan - no
 Ankith - no
 
 Ahmad Q- No
+
+nini : no
 
 Jia - No
 
