@@ -13,6 +13,8 @@ Jia Zhan - Chose features to work on
 
 Ahmad Khan - Looked at features to be implemented
 
+Nini Ola - discuss new features to be implemented 
+
 
 # What will you do today : 
 
@@ -26,6 +28,8 @@ Jia Zhan - work on the features that i've chosen
 
 Ahmad Khan -  Researching the necessary features
 
+Nini ola - working on improving code 
+
 
 # Are there any impediments or blockers :
 
@@ -38,3 +42,5 @@ Ahmad Qureshi - No
 Jia zhan -No
 
 Ahmad Khan - no
+
+nini - no
