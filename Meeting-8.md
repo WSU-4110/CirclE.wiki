@@ -16,6 +16,8 @@ Jia - Create headline and design the pattern
 
 Ahmad Khan: Add all features inside the settings page
 
+Nini : worked on home page and home page features
+
 
 # What will you do today? 
 
@@ -29,6 +31,8 @@ Jia - Create 4 blocks for different categories
 
 Ahmad Khan- Work on the delete account
 
+Nini ola - work on organization homepage and database
+
 
 # Are there any impediments or blockers? 
 
@@ -39,5 +43,7 @@ Ankith -  No.
 Ahmad Q-NO
 
 Jia - No
+
+Nini - no
 
 Ahmad Khan - No
