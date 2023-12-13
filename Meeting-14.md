@@ -11,6 +11,8 @@ Ahmad Qureshi- Planned on working on UI upgrades
 
 Ahmad Khan - Collaborated with ankith on newsletter page 
 
+Nini Ola: working on connecting categories to database and finalizing other pages 
+
 
 Jia - Separate headline and items that i had for my page so headline will stick to top as individual block when scrolled down 
 
@@ -27,6 +29,7 @@ Jia- worked on another  cate pages
 
 Ahmad Khan - Work on UI 
 
+Nini Ola - worked on ui
 
 
 # Are there any impediments or blockers : 
@@ -40,3 +43,5 @@ Ahmad Q - No
 Ahmad Khan - no
 
 Jia - NO
+
+NIni - no
