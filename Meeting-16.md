@@ -14,6 +14,9 @@ Jia - Working with Ankith for the item page and drop down menu
 Ahmad Khan - Added my features on Ankiths base code.
 
 
+Nini - categories, homepage and organization homepage for user and organization
+
+
 # What will you do today : 
 
 Shayan - Research on how to implement isProfitable in code
@@ -26,6 +29,7 @@ Jia -Working on new pages
 
 Ahmad K - Debug any errors
 
+nini- error debug
 
 # Are there any impediments or blockers :
 
@@ -34,6 +38,8 @@ Shayan - No
 Ankith - No
 
 Ahmad Q- No
+
+nini - no 
 
 Jia -No
 
