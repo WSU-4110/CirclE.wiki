@@ -15,6 +15,8 @@ Ahmad Q- Team worked on their assigned features
 
 Ankith - added final touches to newsletter.js
 
+Jia - Change pages to items page, add button feature and ios alart system
+
 Ahmad Khan - Features work according to specfications
 
 Nini Ola - using feedback to make app better/ paying more attention to feature requirements 
