@@ -113,6 +113,8 @@ finalized all sections worked on: home page, categories page, displaying reuse, 
 
 Shayan - none
 
+Jia - None
+
 Ankith - none
 
 Ahmad Q0 None
