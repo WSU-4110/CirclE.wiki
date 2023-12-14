@@ -10,7 +10,7 @@ Welcome to the CirclE wiki!
 * Shayan Bhatti
 * Ankith Goutham
 * Ahmad Khan
-* Jia Khan
+* Jia Zhan
 
 
 
