@@ -39,6 +39,7 @@ Nini Ola : better time management and implementing features fully
 Ahmad Qureshi- Make sure features are done and UI looks good.
 
 Ahmad Khan-  making sure to merge earlier to test features well before presentation
+Jia- Improve on categories
 
 
 
